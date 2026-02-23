@@ -1,4 +1,4 @@
-# DNSMASQ for Root DNS-Servers Wiki
+# DNSMASQ for Root DNS Server (Wiki)
 
 ### Getting Started
 - [[Home]]
