@@ -1,8 +1,11 @@
-### License
+## License
 
-| | |
-|---|---|
-| **Original dnsmasq** | Copyright © Simon Kelley — [[GNU GPL v2/v3](http://www.gnu.org/licenses/gpl.html)](http://www.gnu.org/licenses/gpl.html) |
-| **RootDNS Edition** | Copyright © 2026 Aviontex GmbH, Germany (Torsten Jahnke) — [[GNU GPL v2/v3](http://www.gnu.org/licenses/gpl.html)](http://www.gnu.org/licenses/gpl.html) |
+Based on [dnsmasq](http://www.thekelleys.org.uk/dnsmasq/doc.html) by Simon Kelley.
 
-This software is provided "as is", without warranty of any kind.
+- Original dnsmasq: Copyright © Simon Kelley, GNU GPL v2 or v3
+- RootDNS modifications: Copyright © 2026 Aviontex GmbH, Germany (Torsten Jahnke)
+
+Licensed under the GNU General Public License v2 (or, at your option, v3).
+See COPYING for details.
+
+**THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.**
