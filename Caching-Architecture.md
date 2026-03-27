@@ -8,14 +8,14 @@ dnsmasq-Root uses **two independent caches** that work together to minimize netw
 
 ```
                     ┌─────────────────────────┐
-                    │     Standard DNS Cache   │
-  Client query ───→ │  (final A/AAAA/MX/...)   │ ──→ Cache hit? Return immediately.
+                    │     Standard DNS Cache  │
+  Client query ───→ │  (final A/AAAA/MX/...)  │ ──→ Cache hit? Return immediately.
                     └────────────┬────────────┘
                                  │ Cache miss
                                  ▼
                     ┌─────────────────────────┐
-                    │    Delegation Cache      │
-                    │  (NS paths per zone)     │ ──→ Delegation known? Skip to auth server.
+                    │    Delegation Cache     │
+                    │  (NS paths per zone)    │ ──→ Delegation known? Skip to auth server.
                     └────────────┬────────────┘
                                  │ No delegation
                                  ▼
